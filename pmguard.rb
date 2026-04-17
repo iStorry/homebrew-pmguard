@@ -5,21 +5,21 @@
 class Pmguard < Formula
   desc "Use the right package manager, automatically"
   homepage "https://github.com/istorry/pmguard"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/iStorry/pmguard/releases/download/v0.1.0/pmguard_darwin_amd64.tar.gz"
-      sha256 "76a4188195367eb2119d9482860a1a3e9aa23c206f77ae80290bdbcd21495a55"
+      url "https://github.com/iStorry/pmguard/releases/download/v0.1.1/pmguard_darwin_amd64.tar.gz"
+      sha256 "068aadafc4288984ae957586510bd81b0754271d739cf5b122d3385abe9885af"
 
       define_method(:install) do
         bin.install "pmguard"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/iStorry/pmguard/releases/download/v0.1.0/pmguard_darwin_arm64.tar.gz"
-      sha256 "3df9a4b667fdd6dab1e773b0eb6476651b09a3b1d144218159eba903abf72188"
+      url "https://github.com/iStorry/pmguard/releases/download/v0.1.1/pmguard_darwin_arm64.tar.gz"
+      sha256 "4330dfa7165fd38c5446a0bcaf0b7a6552e5876f60eabd5777d10f4da3a7bbca"
 
       define_method(:install) do
         bin.install "pmguard"
@@ -29,15 +29,15 @@ class Pmguard < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/iStorry/pmguard/releases/download/v0.1.0/pmguard_linux_amd64.tar.gz"
-      sha256 "05b27290d403c937df15d4887d6424d716f9b6adaa1cd57142cc9763e759faaf"
+      url "https://github.com/iStorry/pmguard/releases/download/v0.1.1/pmguard_linux_amd64.tar.gz"
+      sha256 "515d72d288b9fd521c1326d0d1fbb2551ab776713f1c35a9be0d9229059c3671"
       define_method(:install) do
         bin.install "pmguard"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/iStorry/pmguard/releases/download/v0.1.0/pmguard_linux_arm64.tar.gz"
-      sha256 "abb5b617345b46abac934774c254fe2fe830ee3f2e7e8f1e6b4092dfd4785748"
+      url "https://github.com/iStorry/pmguard/releases/download/v0.1.1/pmguard_linux_arm64.tar.gz"
+      sha256 "335bb336be7c7f4081cd2fa1505fc92b86f43ba4fc9246fa9a94115f17527bae"
       define_method(:install) do
         bin.install "pmguard"
       end
